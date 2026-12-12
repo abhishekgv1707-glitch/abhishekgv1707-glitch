@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**abhishekgv1707-glitch/abhishekgv1707-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Abhishek G V
 
-Here are some ideas to get you started:
+### Full Stack Developer | Information Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an engineering student passionate about building meaningful software, exploring new technologies, and contributing to open-source projects.
+
+- 🎓 Information Science Engineering student at SJBIT, Bangalore.
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌱 Currently learning, building projects, and starting my open-source journey.
+- 🚀 Believe in learning by building and contributing.
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** C, C++, JavaScript, TypeScript, Python
+- **Frontend:** HTML, CSS, React.js, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** Firebase, Supabase
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- **CivicPulse** – A living-city platform focused on civic engagement.
+- **SecureGov Vault** – A secure digital records management prototype.
+- **Abhishek Portfolio** – My personal developer portfolio.
+
+### 🎯 Current Goals
+
+- Strengthen my software development fundamentals.
+- Contribute to real-world open-source projects.
+- Explore AI/ML and full-stack engineering.
+- Collaborate with developers and learn from the community.
+
+### 🤝 Let's Connect
+
+- GitHub: [@abhishekgv1707-glitch](https://github.com/abhishekgv1707-glitch)
+
+---
+
+⭐ *Always learning. Always building. Always improving.*
